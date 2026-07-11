@@ -1,0 +1,9 @@
+﻿Debug/
+*.o
+*.d
+*.su
+*.cyclo
+*.list
+*.map
+.settings/
+.DS_Store
