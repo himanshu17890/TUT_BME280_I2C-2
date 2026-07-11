@@ -9,6 +9,11 @@ Interfacing the Bosch BME280 environmental sensor with an STM32F103C8T6 (Blue Pi
 - 32-bit compensation formulas for temperature, pressure, and humidity
 - Configurable oversampling, IIR filter, standby time, and operating mode
 - Chip ID verification before every read cycle
+  
+### PIN CONFIGURATION 
+<img width="1012" height="702" alt="image" src="https://github.com/user-attachments/assets/323788ee-6791-412d-84a3-541783dec533" />
+
+
 
 ## Hardware
 
@@ -19,6 +24,12 @@ Interfacing the Bosch BME280 environmental sensor with an STM32F103C8T6 (Blue Pi
 | Programmer        | ST-Link V2                  |
 
 ### Wiring
+
+###wiring diagram
+<img width="725" height="866" alt="image" src="https://github.com/user-attachments/assets/c58b125c-ab76-47a9-bbb7-e4a3562b0b67" />
+
+
+
 
 | BME280 Pin | STM32 Pin | Function          |
 |------------|-----------|-------------------|
